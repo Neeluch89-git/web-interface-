@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchaudio
+soundfile
+deepfilternet
+pydub
+python-multipart
+jinja2

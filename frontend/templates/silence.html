@@ -1,0 +1,53 @@
+{% extends "index.html" %}
+
+{% block content %}
+
+<!-- Make page behave like YouTube layout -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const content = document.querySelector(".content");
+    if (content) {
+        content.classList.add("youtube-page");
+    }
+});
+</script>
+
+<!-- ================= CENTER CARD ================= -->
+<div class="silence-wrapper">
+
+    <div class="silence-card">
+
+        <h2>🔇 Add Silence</h2>
+
+        <!-- Upload -->
+        <label>Upload Audio File</label>
+        <input type="file" id="silenceFile" accept="audio/*" required>
+
+        <!-- Silence Before -->
+        <label>Add Silence Before (seconds)</label>
+        <input type="number" id="silenceBefore" value="0" min="0">
+
+        <!-- Silence After -->
+        <label>Add Silence After (seconds)</label>
+        <input type="number" id="silenceAfter" value="0" min="0">
+
+        <!-- File Name -->
+        <label>Output File Name</label>
+        <input type="text" id="customNameSilence" placeholder="Enter file name" required>
+
+        <!-- ✅ FIXED BUTTON ID -->
+        <button id="silenceBtn" type="button">Generate Audio</button>
+
+        <div id="silenceOutput" style="margin-top:15px;"></div>
+
+    </div>
+
+</div>
+
+<!-- ================= RIGHT SIDE HISTORY ================= -->
+<div class="history-panel">
+    <h3>History</h3>
+    <div id="silence-history"></div>
+</div>
+
+{% endblock %}

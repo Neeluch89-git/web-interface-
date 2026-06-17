@@ -1,0 +1,284 @@
+/* ===================== GENERAL BODY ===================== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f2fe;
+}
+
+/* ===================== SIDEBAR ===================== */
+.sidebar {
+    width: 220px;
+    background-color: #111827;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+}
+
+.sidebar h2 {
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.sidebar a:hover {
+    background-color: #1f2933;
+}
+
+/* ===================== MAIN CONTENT ===================== */
+.content {
+    margin-left: 240px;
+    padding: 40px;
+    /*all pages scrool bar min-height: 100vh;*/
+}
+
+/* ===================== YOUTUBE PAGE ONLY ===================== */
+.content.youtube-page {
+    margin-right: 340px;
+}
+
+/* ===================== YOUTUBE CENTER CARD ===================== */
+.youtube-center-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+/* 🔒 FIXED YOUTUBE CARD */
+.youtube-container {
+    background: white;
+    position: fixed;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 40px;
+    border-radius: 12px;
+    width: 600px;/*to icrese card width */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: -20px;/*this is for reduce space between boxces*/
+    z-index: 9999;
+}
+
+.youtube-title {
+    text-align: center;
+    font-size: 28px;
+}
+
+.youtube-container input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.youtube-container button {
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===================== HISTORY PANEL ===================== */
+.history-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 320px;
+    height: 100vh;
+    background:  #e0f2fe;
+    padding: 20px;
+    box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+    overflow-y: auto;
+    z-index: 200;
+}
+
+.history-panel h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+/* ===================== AUDIO CARD ===================== */
+.audio-card {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.audio-card audio {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ===================== THREE DOT MENU ===================== */
+.audio-menu {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 20;
+}
+
+.audio-menu-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 22px;
+    background: white;
+    width: 170px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.audio-menu:hover .audio-menu-content {
+    display: block;
+}
+
+/* ===================== AUDIO DENOISE CARD ===================== */
+.denoise-container {
+    background: white;
+    position: fixed;
+    top: 180px;/*up and down if valu incerese it will move to down*/
+    left: 50%;
+    transform: translateX(-60%);/*right side*/
+    padding: 60px;
+    border-radius: 12px;
+    width: 500px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 9999;
+}
+
+.denoise-title {
+    text-align: center;
+    font-size: 28px;
+}
+
+.denoise-container input[type="file"],
+.denoise-container input#customNameDenoise,
+.denoise-container select#denoiseFormat {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.denoise-container button#denoiseBtn {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.denoise-container button#denoiseBtn:hover {
+    background-color: #0ea5e9;
+}
+
+/* ===================== 🏠 HOME PAGE CARDS (NEW - FIX) ===================== */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 80px;
+}
+
+.home-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+}
+
+.home-card h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #0f172a;
+}
+
+.home-card p {
+    color: #475569;
+    font-size: 15px;
+}
+/* ===================== SILENCE PAGE ===================== */
+
+.silence-wrapper {
+    position: fixed;
+    top: -10%;
+    left: 80px; /* sidebar width */
+    width: calc(100% - 240px);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.silence-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    width: 500px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.silence-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.silence-card input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.silence-card button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.silence-card button:hover {
+    background-color: #0ea5e9;
+}

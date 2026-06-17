@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}AI Voice Studio{% endblock %}</title>
+    <link rel="stylesheet" href="/static/layout.css">
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+<div class="sidebar">
+    <h2>AI Voice Studio</h2>
+
+    <a href="/">🏠 Home</a>
+    <a href="/youtube">▶️ YouTube Audio Extraction</a>
+    <a href="/denoise">🎧 Audio Denoise</a>
+    <a href="/silence">🔇 Add Silence</a>
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="content {% block page_class %}{% endblock %}">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

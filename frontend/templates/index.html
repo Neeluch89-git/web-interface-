@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<h1 style="margin-bottom:30px;">Welcome to AI Audio Studio</h1>
+
+<div class="home-cards">
+
+    <div class="home-card" onclick="window.location.href='/youtube'">
+        <h3>▶️ YouTube Audio Extraction</h3>
+        <p>Extract audio from YouTube videos with time trimming.</p>
+    </div>
+
+    <div class="home-card" onclick="window.location.href='/denoise'">
+        <h3>🎧 Audio Denoising</h3>
+        <p>Remove background noise using DeepFilterNet.</p>
+    </div>
+
+    <div class="home-card" onclick="window.location.href='/silence'">
+        <h3>🔇 Add Silence</h3>
+        <p>Add silence before or after audio files.</p>
+    </div>
+
+    <div class="home-card disabled">
+        <h3>🗣️ Text to Speech</h3>
+        <p>Convert text into natural voice.</p>
+        <span>Coming Soon</span>
+    </div>
+
+</div>
+
+{% endblock %}

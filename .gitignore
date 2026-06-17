@@ -1,0 +1,10 @@
+backend/venv/
+venv/
+__pycache__/
+.vscode/
+
+backend/history/
+backend/storage/
+
+*.mp3
+*.wav

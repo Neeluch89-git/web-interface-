@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Audio Denoise{% endblock %}
+
+{% block content %}
+
+<div class="denoise-center-wrapper">
+    <div class="denoise-container">
+        <h1 class="denoise-title">Audio Denoise</h1>
+
+        <input type="file" id="denoiseFile" accept="audio/*">
+        <input id="customNameDenoise" placeholder="Enter file name (optional)">
+
+        <select id="denoiseFormat" style="width:100%; padding:12px; border-radius:8px; border:1px solid #ccc;">
+            <option value="wav">WAV</option>
+            <option value="mp3">MP3</option>
+        </select>
+
+        <button id="denoiseBtn">Denoise Audio</button>
+
+        <div id="denoiseOutput"></div>
+    </div>
+</div>
+
+<!-- ================= HISTORY PANEL ================= -->
+<div class="history-panel">
+    <h3>History</h3>
+    <div id="denoise-history"></div>
+</div>
+
+{% endblock %}

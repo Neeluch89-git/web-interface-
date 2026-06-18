@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title %}AI Studio - AI Voice Studio{% endblock %}
+
+{% block page_class %}ai-studio-page{% endblock %}
+
+{% block content %}
+<div class="ai-studio-wrapper">
+  <div class="ai-studio-card">
+    <h2>AI STDIO</h2>
+    <p>Signed in to AI STUDIO</p>
+
+    <div class="stdio">
+      <textarea id="stdioInput" placeholder="Type a prompt here..." rows="6"></textarea>
+      <button id="runBtn">Run</button>
+    </div>
+
+    <div id="stdioOutput" class="stdio-output"></div>
+  </div>
+</div>
+
+<script>
+  document.getElementById('runBtn')?.addEventListener('click', () => {
+    const input = document.getElementById('stdioInput').value.trim();
+    const out = document.getElementById('stdioOutput');
+    if (!input) {
+      out.innerText = 'Please enter a prompt.';
+      return;
+    }
+    // Demo response: echo with random id
+    const id = Math.floor(Math.random() * 9000) + 1000;
+    out.innerText = `Response [${id}]:\nYou asked: ${input}\n(This is a demo response.)`;
+  });
+</script>
+
+{% endblock %}

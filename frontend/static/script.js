@@ -279,3 +279,23 @@ function deleteHistory(key, index, containerId) {
   localStorage.setItem(key, JSON.stringify(history));
   loadHistory(key, containerId);
 }
+
+
+// ======= LOGIN FORM CLIENT VALIDATION =======
+document.addEventListener('DOMContentLoaded', () => {
+  const loginForm = document.getElementById('loginForm');
+  if (!loginForm) return;
+
+  loginForm.addEventListener('submit', (e) => {
+    const username = document.getElementById('username');
+    const password = document.getElementById('password');
+
+    if (!username.value || !password.value) {
+      e.preventDefault();
+      alert('Please enter username and password');
+      return;
+    }
+
+    // Allow form to submit to server route - no AJAX by default
+  });
+});
